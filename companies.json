@@ -28821,5 +28821,241 @@
         }
       ]
     }
+  },
+  {
+    "name": "Pine Solutions",
+    "slug": "pine-solutions",
+    "site": "https://pinesolutions.ca/",
+    "profile": {
+      "business_type": "Consulting",
+      "sector": "AI Services",
+      "stage": "Startup",
+      "hq": "Montréal",
+      "province": "QC"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": null,
+    "readAt": "2026-12-21",
+    "products": [],
+    "facts": {
+      "owner": [
+        {
+          "value": "Serves Montréal and Québec City; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://pinesolutions.ca/en/about/",
+          "quote": "We serve Montréal, Québec City and remote clients, in French and English.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "Website forms received in Montréal; requests emailed from the US",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://pinesolutions.ca/en/privacy-policy/",
+          "quote": "Hosting the site and receiving forms in Canada (Montréal region). The site is served from servers in North America and Europe, and your requests are emailed to us from the United States.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [
+        {
+          "value": "Builds custom models trained on the client's data; outside models not named",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://pinesolutions.ca/en/services/artificial-intelligence/",
+          "quote": "AI software and predictive models trained on your data.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [
+        {
+          "value": "Québec's Law 25",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://pinesolutions.ca/en/privacy-policy/",
+          "quote": "It follows Québec's Act respecting the protection of personal information in the private sector (Law 25).",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://pinesolutions.ca/en/about/",
+          "quote": "Pine Solutions is a software and AI firm for small organizations.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://pinesolutions.ca/",
+          "quote": "Votre techno. Vos deux mains sur le volant.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "Privacy contact Julien Martel, co-founder, by email",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://pinesolutions.ca/en/privacy-policy/",
+          "quote": "For any question, request or complaint, write to info@pinesolutions.ca",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "person",
+          "name": "Julien Martel",
+          "phone": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Beket AI",
+    "slug": "beket-ai",
+    "site": "https://beket.ai/",
+    "profile": {
+      "business_type": "Software",
+      "sector": "AI Services",
+      "stage": "Startup",
+      "hq": "Vancouver",
+      "province": "BC"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": null,
+    "readAt": "2026-12-21",
+    "products": [],
+    "facts": {
+      "owner": [
+        {
+          "value": "Vancouver-based; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://beket.ai/about/",
+          "quote": "Beket AI was founded in 2026 and is based in Vancouver, BC, Canada.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "Hosted in the US",
+          "mark": {
+            "kind": "elsewhere"
+          },
+          "url": "https://beket.ai/privacy-policy/",
+          "quote": "Our Services are hosted in the United States.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [
+        {
+          "value": "Checks answers from outside AI tools such as ChatGPT, Gemini and Perplexity",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://beket.ai/terms/",
+          "quote": "The Service interacts with third-party AI Platforms (such as ChatGPT, Google Gemini, and Perplexity AI) to retrieve and analyze AI-generated outputs.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [
+        {
+          "value": "PIPEDA and BC PIPA, with the GDPR and California's CCPA",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://beket.ai/terms/",
+          "quote": "Canada: the Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy legislation, including British Columbia's PIPA",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://beket.ai/",
+          "quote": "Beket AI is an AI search visibility (AEO/GEO) platform.",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://beket.ai/fr/",
+          "quote": "Que dit l'IA de votre entreprise",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "General email address",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://beket.ai/about/",
+          "quote": "team@beket.ai",
+          "checkedAt": "2026-12-21",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
   }
 ]
