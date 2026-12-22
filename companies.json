@@ -29057,5 +29057,123 @@
         }
       ]
     }
+  },
+  {
+    "name": "3D3D",
+    "slug": "3d3d",
+    "site": "https://ai.3d3d.ca/",
+    "profile": {
+      "business_type": "Software",
+      "sector": "AI Services",
+      "stage": "Small Business",
+      "hq": "Fredericton",
+      "province": "NB"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": null,
+    "readAt": "2026-12-22",
+    "products": [],
+    "facts": {
+      "owner": [
+        {
+          "value": "Fredericton, New Brunswick; owner not named on the site",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://3d3d.ca/",
+          "quote": "Made in Fredericton, New Brunswick, on solar and battery power with a generator top-up when it is needed, and shipped worldwide.",
+          "checkedAt": "2026-12-22",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "Site and services use US providers (Cloudflare, Resend, Google, Anthropic); an on-site AI computer keeps files in your office",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://3d3d.ca/privacy",
+          "quote": "Cloudflare, Resend, Google and Anthropic are US-based companies. By using our site and services, your information may be transferred to and processed in the United States",
+          "checkedAt": "2026-12-22",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [
+        {
+          "value": "Anthropic for its site services; Private AI runs on a computer in your office",
+          "mark": {
+            "kind": "elsewhere"
+          },
+          "url": "https://3d3d.ca/privacy",
+          "quote": "Cloudflare, Resend, Google and Anthropic are US-based companies.",
+          "checkedAt": "2026-12-22",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [
+        {
+          "value": "PIPEDA",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://3d3d.ca/privacy",
+          "quote": "Under Canadian privacy law (PIPEDA) and applicable US state privacy laws (including California's CCPA/CPRA), you have the right to access, correct, or delete",
+          "checkedAt": "2026-12-22",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://ai.3d3d.ca/",
+          "quote": "Product Video Made From Your Real Part",
+          "checkedAt": "2026-12-22",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://ai.3d3d.ca/",
+          "quote": "FR Français",
+          "checkedAt": "2026-12-22",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "The owner, by email",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://3d3d.ca/privacy",
+          "quote": "The person responsible for protecting personal information at 3D3D is its owner. Write to info@3d3d.ca",
+          "checkedAt": "2026-12-22",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "person",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
   }
 ]
