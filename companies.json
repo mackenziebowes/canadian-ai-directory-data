@@ -29520,5 +29520,190 @@
         }
       ]
     }
+  },
+  {
+    "name": "Dorascribe",
+    "slug": "dorascribe",
+    "site": "https://dorascribe.ai/",
+    "profile": {
+      "business_type": "Software",
+      "sector": "Clinical Documentation",
+      "stage": "Startup",
+      "hq": "Burlington",
+      "province": "ON"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": "https://dorascribe.ai/blog",
+    "readAt": "2026-12-29",
+    "products": [
+      {
+        "name": "Dorascribe",
+        "url": "https://dorascribe.ai/",
+        "group": "clinic-notes",
+        "alternativeTo": [
+          "Otter"
+        ],
+        "does": {
+          "value": "Turns recorded patient visits into draft clinical notes and referral letters",
+          "url": "https://dorascribe.ai/",
+          "quote": "It turns recorded patient visits into draft clinical notes, such as SOAP notes, and draft referral letters.",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "price": {
+          "value": "Free for 50 transcriptions a month; paid plans from US$25 a month",
+          "url": "https://dorascribe.ai/",
+          "quote": "The Community plan is free and includes 50 transcriptions a month. Paid plans are priced in US dollars per user per month: Essential is $25",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "readAt": "2026-12-29"
+      }
+    ],
+    "facts": {
+      "owner": [
+        {
+          "value": "Founded by Dr. Chinedu Nwangwu, a Canadian family physician; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://dorascribe.ai/",
+          "quote": "Dorascribe was founded by Dr. Chinedu Nwangwu, a Canadian family physician.",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Incorporated in Ontario",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://dorascribe.ai/privacy-policy",
+          "quote": "Dorascribe Inc. is incorporated under the laws of Ontario, Canada",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "May be transferred to Canada, the US, Nigeria or other countries",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://dorascribe.ai/privacy-policy",
+          "quote": "We may transfer Personal Information to countries where we or our service providers operate, including Canada, the United States, and Nigeria.",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [
+        {
+          "value": "Uses outside AI providers; not named, and place not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://dorascribe.ai/privacy-policy",
+          "quote": "Cloud hosting and AI service providers",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [
+        {
+          "value": "PIPEDA, the US laws HIPAA and CCPA, and Nigeria's National Health Act",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://dorascribe.ai/privacy-policy",
+          "quote": "Health Insurance Portability and Accountability Act (HIPAA) California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA) Personal Information Protection and Electronic Documents Act (PIPEDA) Nigeria’s National Health Act of 2014",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Terms governed by Ontario law",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://dorascribe.ai/terms-and-conditions",
+          "quote": "These Terms shall be governed by the laws of the Province of Ontario, Canada.",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://dorascribe.ai/",
+          "quote": "AI Medical Scribe for Clinical Documentation",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://dorascribe.ai/fr",
+          "quote": "Scribe médical IA pour la documentation clinique",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "help@dorascribe.com, by email",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://dorascribe.ai/privacy-policy",
+          "quote": "help@dorascribe.com",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        },
+        {
+          "value": "Burlington office address",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://dorascribe.ai/privacy-policy",
+          "quote": "4145 North Service Road, 2nd Floor",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
   }
 ]
