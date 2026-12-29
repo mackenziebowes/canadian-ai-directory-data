@@ -29175,5 +29175,138 @@
         }
       ]
     }
+  },
+  {
+    "name": "Hopscotch",
+    "slug": "hopscotch",
+    "site": "https://hopscotchlabs.ai/",
+    "profile": {
+      "business_type": "Model or API",
+      "sector": "LLM router",
+      "stage": "Startup",
+      "hq": "Toronto",
+      "province": "ON"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": "https://hopscotchlabs.ai/blogs",
+    "readAt": "2026-12-29",
+    "products": [],
+    "facts": {
+      "owner": [
+        {
+          "value": "Canadian-owned, based in Toronto",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://hopscotchlabs.ai/router/canada",
+          "quote": "Hopscotch is Canadian-owned and based in Toronto.",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "May be processed in Canada, the US and other countries",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://hopscotchlabs.ai/privacy",
+          "quote": "We and our providers may process your data in Canada, the United States, and other countries",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Prompts and responses not stored by default; request metadata is kept",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://hopscotchlabs.ai/privacy",
+          "quote": "Prompts and responses are not stored by default.",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [
+        {
+          "value": "With the provider of the model you pick, which may be in Canada, the US or another country",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://hopscotchlabs.ai/privacy",
+          "quote": "We and our providers may process your data in Canada, the United States, and other countries",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [
+        {
+          "value": "Terms governed by Ontario law (no privacy act named)",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://hopscotchlabs.ai/terms",
+          "quote": "are governed by the laws of the Province of Ontario and the federal laws of Canada that apply there",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://hopscotchlabs.ai/",
+          "quote": "We build the tools that put AI agents to work.",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "Kevin Callahan, CEO and co-founder, by email",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://hopscotchlabs.ai/privacy",
+          "quote": "kevin@hopscotchlabs.ai",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "person",
+          "name": "Kevin Callahan",
+          "phone": null
+        },
+        {
+          "value": "Toronto office address",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://hopscotchlabs.ai/privacy",
+          "quote": "333 Bay St. #2400",
+          "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
   }
 ]
