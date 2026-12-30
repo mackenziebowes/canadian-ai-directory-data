@@ -29402,7 +29402,7 @@
     "listings": [],
     "jobsBoard": null,
     "newsroom": "https://hopscotchlabs.ai/blogs",
-    "readAt": "2026-12-29",
+    "readAt": "2026-12-30",
     "products": [],
     "facts": {
       "owner": [
@@ -29433,13 +29433,25 @@
           }
         },
         {
-          "value": "Prompts and responses not stored by default; request metadata is kept",
+          "value": "Prompts and responses not stored by default",
           "mark": {
             "kind": "notStated"
           },
           "url": "https://hopscotchlabs.ai/privacy",
           "quote": "Prompts and responses are not stored by default.",
-          "checkedAt": "2026-12-29",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Request metadata kept for 90 days",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://docs.hopscotchlabs.ai/manage/data-and-privacy",
+          "quote": "Current retention window 90 days",
+          "checkedAt": "2026-12-30",
           "status": {
             "kind": "current"
           }
