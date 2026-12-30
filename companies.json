@@ -29717,5 +29717,177 @@
         }
       ]
     }
+  },
+  {
+    "name": "AutoInference",
+    "slug": "autoinference",
+    "site": "https://autoinference.ai/",
+    "profile": {
+      "business_type": "Model or API",
+      "sector": "AI inference",
+      "stage": "Startup",
+      "hq": "Toronto",
+      "province": "ON"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": "https://autoinference.ai/blog",
+    "readAt": "2026-12-30",
+    "products": [],
+    "facts": {
+      "owner": [
+        {
+          "value": "A Canadian company, owned and operated in Canada",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://www.tokcan.ca/fr",
+          "quote": "Une entreprise canadienne, détenue et opérée ici, sous juridiction canadienne.",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "TokCAN, its Canadian service: prompts, replies and logs stay in Canada",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://www.tokcan.ca/",
+          "quote": "Your prompts, completions and logs are processed on Canadian soil and don’t leave the country.",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Its main platform: may be processed in Canada, the US, the EU, Asia or elsewhere",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://autoinference.ai/terms",
+          "quote": "Customer Content may be processed in Canada, the United States, the European Union, Asia or other regions where we or our infrastructure providers operate.",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [
+        {
+          "value": "TokCAN: on GPUs in Canada",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://www.tokcan.ca/subprocessors",
+          "quote": "PolarGrid GPU compute that runs model inference Canada",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Its main platform: varies by workload, in Canada, the US, the EU or Asia",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://autoinference.ai/dpa",
+          "quote": "Varies by workload: Canada, United States, European Union or Asia",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [
+        {
+          "value": "Terms governed by Ontario law (no Canadian privacy act named)",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://autoinference.ai/terms",
+          "quote": "These Terms are governed by the laws of the Province of Ontario and the federal laws of Canada that apply there.",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://www.tokcan.ca/",
+          "quote": "Canadian infrastructure. Canadian company. Canadian dollars.",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://www.tokcan.ca/fr",
+          "quote": "Une infrastructure canadienne. Une entreprise de chez nous. Des dollars d’ici.",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "Deval Pandya, CEO, through the privacy email",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://autoinference.ai/privacy",
+          "quote": "Deval Pandya, our CEO, is responsible for our compliance with privacy law. You can reach our Privacy Officer at privacy@autoinference.ai",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "person",
+          "name": "Deval Pandya",
+          "phone": null
+        },
+        {
+          "value": "TokCAN pricing and capacity, by email",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://www.tokcan.ca/",
+          "quote": "Email hello@tokcan.ca",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        },
+        {
+          "value": "Toronto office address",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://www.tokcan.ca/compute-terms",
+          "quote": "1967 Dundas Street East, Toronto, ON M4L 1M7",
+          "checkedAt": "2026-12-30",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
   }
 ]
