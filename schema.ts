@@ -164,3 +164,17 @@ export function parseCompared(raw: unknown): Compared[] {
     return r as unknown as Compared
   })
 }
+
+/** What one company does, in a few plain words, with the words on its own page that say so. Written beside the records, not in them, so the weekly check leaves it alone. */
+export type CompanyLine = { text: string; url: Url; quote: string; readAt: IsoDate }
+/** Reads site-data/lines.json: slug -> line. Every fault is named. `slugs` are the companies that exist. */
+export function parseLines(raw: unknown, slugs: Set<Slug>): Record<Slug, CompanyLine> {
+  const file = "site-data/lines.json"
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) throw new Error(`${file} must be an object of slug -> { text, url, quote, readAt }`)
+  for (const [slug, l] of Object.entries(raw as Record<string, Partial<CompanyLine>>)) {
+    if (!slugs.has(slug)) { console.warn(`warning: ${file} has a line for "${slug}", which is not in site-data/companies.json`); continue }
+    if (!l.text || l.text.length > 64 || !l.text.endsWith(".")) throw new Error(`${file}: ${slug} needs a text of at most 64 characters ending in a full stop; it has ${JSON.stringify(l.text)}`)
+    if (!l.url?.startsWith("https://") || !l.quote || !/^\d{4}-\d{2}-\d{2}$/.test(l.readAt ?? "")) throw new Error(`${file}: ${slug} needs an https url, a quote from that page and the day it was read`)
+  }
+  return raw as Record<Slug, CompanyLine>
+}
