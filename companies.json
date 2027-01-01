@@ -599,25 +599,23 @@
       ],
       "models": [
         {
-          "value": "On your own hardware",
+          "value": "On your premises, on the device or in the cloud",
           "mark": {
             "kind": "partly"
           },
           "url": "https://www.formic.ai/",
-          "quote": "deployable on-prem, never used to train the model",
-          "checkedAt": "2026-12-29",
+          "quote": "Deploy Formic on-premises, on-device or in the cloud",
+          "checkedAt": "2027-01-01",
           "status": {
-            "kind": "changed",
-            "was": "deployable on-prem, never used to train the model",
-            "on": "2026-12-29"
+            "kind": "current"
           }
         }
       ],
       "law": [
         {
-          "value": "PIPEDA and Digital Charter Implementation Act",
+          "value": "PIPEDA, the Digital Charter Implementation Act and the GDPR",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://www.formic.ai/privacypolicy",
           "quote": "maintain compliance with federal and provincial legislation (including the Personal Information Protection and Electronic Documents Act (PIPEDA), the Digital Charter Implementation Act",
@@ -710,6 +708,18 @@
           "url": "https://hustlebench.com/",
           "quote": "HustleBench is engaged when modernization pressure, organizational uncertainty, and complex technology environments converge. Leadership turns to us for experienced judgment to help orchestrate decisions, demystify complex programs that span business and technology, and guide teams forward with confidence.",
           "checkedAt": "2026-11-12",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://hustlebench.com/",
+          "quote": "Advisory Leadership Contact EN FR",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -939,19 +949,19 @@
       ],
       "contact": [
         {
-          "value": "Contact form",
+          "value": "Toronto phone and address",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://www.kainos.com/contact-us",
-          "quote": "Please complete the contact form below and someone will be in touch as soon as possible.",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.kainos.com/contact-us/americas/Toronto",
+          "quote": "Commerce Court North, 25 King Street West, Toronto, M5L 2A1 Phone +1 647 931 0589",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
-          "reach": "contactPage",
+          "reach": "generalLine",
           "name": null,
-          "phone": null
+          "phone": "6479310589"
         }
       ]
     }
@@ -1495,19 +1505,19 @@
       ],
       "contact": [
         {
-          "value": "General email address",
+          "value": "Phone and email",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://moneliautomation.com/terms/",
-          "quote": "info@moneliautomation.com",
-          "checkedAt": "2026-12-29",
+          "url": "https://moneliautomation.com/contact",
+          "quote": "+1 (548) 490‑7101",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
           "reach": "generalLine",
           "name": null,
-          "phone": null
+          "phone": "5484907101"
         }
       ]
     }
@@ -2677,9 +2687,9 @@
       ],
       "law": [
         {
-          "value": "PIPEDA and BC PIPA",
+          "value": "PIPEDA, BC PIPA and California's CCPA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://caseway.ai/privacy",
           "quote": "Caseway complies with Canada's Personal Information Protection and Electronic Documents Act (PIPEDA) and, for British Columbia residents, the BC Personal Information Protection Act (BC PIPA).",
@@ -2850,18 +2860,18 @@
       ],
       "contact": [
         {
-          "value": "Contact form; reply within one business day",
+          "value": "Mansoor Haghighi, President, by email",
           "mark": {
             "kind": "notStated"
           },
-          "url": "https://canadassunshineca.com/",
-          "quote": "We'll reply from Canada's Sunshine Inc. within one business day.",
-          "checkedAt": "2026-12-29",
+          "url": "https://canadassunshineca.com/security",
+          "quote": "write to Mansoor Haghighi at mansoor@canadassunshineca.com",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
-          "reach": "contactPage",
-          "name": null,
+          "reach": "person",
+          "name": "Mansoor Haghighi",
           "phone": null
         }
       ]
@@ -3164,7 +3174,20 @@
       "owner": [],
       "data": [],
       "models": [],
-      "law": [],
+      "law": [
+        {
+          "value": "The GDPR, in the EU and UK",
+          "mark": {
+            "kind": "elsewhere"
+          },
+          "url": "https://besavvier.com/privacy-policy/",
+          "quote": "Where required by applicable data protection laws (such as the EU's General Data Protection Regulation",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "languages": [
         {
           "value": "en",
@@ -3271,6 +3294,18 @@
           "url": "https://agentiiv.com/",
           "quote": "From raw data to client-ready deliverables, powered by AI that knows your business.",
           "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://agentiiv.com/",
+          "quote": "AI For Good Blog Consulting FR",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -4134,7 +4169,7 @@
           }
         },
         {
-          "value": "Founded in Canada; owner not stated",
+          "value": "Founded in Canada in 1976",
           "mark": {
             "kind": "notStated"
           },
@@ -4232,7 +4267,7 @@
           }
         },
         {
-          "value": "Ottawa-based; owner not stated",
+          "value": "Headquartered in Ottawa",
           "mark": {
             "kind": "notStated"
           },
@@ -4388,9 +4423,9 @@
       "models": [],
       "law": [
         {
-          "value": "Ontario’s PHIPA",
+          "value": "Ontario's PHIPA, the US HIPAA and the GDPR",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://www.chillwall.ai/privacy",
           "quote": "In Canada, the Company is a service provider and may act as a service provider, information manager or electronic service provider under applicable privacy legislation, including Ontario’s Personal Health Information Protection Act (PHIPA) regulations (the “Applicable Laws”).",
@@ -5372,13 +5407,13 @@
     "facts": {
       "owner": [
         {
-          "value": "Certified Aboriginal business; owner not named",
+          "value": "Donna Cona is Aboriginal-owned and operated",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://www.donnacona.com/",
-          "quote": "Certified Aboriginal Business",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.donnacona.com/about-us/",
+          "quote": "We are the largest Aboriginal-owned and -operated business and technology consulting service company in Canada",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -7981,7 +8016,20 @@
     "products": [],
     "facts": {
       "owner": [],
-      "data": [],
+      "data": [
+        {
+          "value": "Inside the customer's own private cloud",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://koananalytics.com/",
+          "quote": "in a Virtual Private Cloud (VPC) inside our customer's secure IT environments",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "models": [],
       "law": [],
       "languages": [
@@ -9745,7 +9793,7 @@
           }
         },
         {
-          "value": "California's CalOPPA, for Do Not Track",
+          "value": "California's CCPA and CalOPPA, and the GDPR",
           "mark": {
             "kind": "elsewhere"
           },
@@ -11604,17 +11652,17 @@
       ],
       "contact": [
         {
-          "value": "Contact form only",
+          "value": "contact@rel-ai-able.com (email)",
           "mark": {
             "kind": "notStated"
           },
-          "url": "https://www.rel-ai-able.com/privacy",
-          "quote": "Contact: via the contact form",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.rel-ai-able.com/contact",
+          "quote": "Prefer your own email? contact@rel-ai-able.com",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
-          "reach": "contactPage",
+          "reach": "generalLine",
           "name": null,
           "phone": null
         }
@@ -13786,9 +13834,9 @@
       "models": [],
       "law": [
         {
-          "value": "Canadian law (no act named)",
+          "value": "Canadian law (no act named), the GDPR and California's CCPA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://troj.ai/legal/privacy-policy/",
           "quote": "comply with Canadian law",
@@ -13888,13 +13936,13 @@
       ],
       "contact": [
         {
-          "value": "General email address",
+          "value": "Email and Vancouver address",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
           "url": "https://ttt.studio/contact",
-          "quote": "info@ttt.studio",
-          "checkedAt": "2026-12-29",
+          "quote": "1250 - 777 Dunsmuir St Vancouver, BC V7Y 1G6",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
@@ -16714,6 +16762,18 @@
           "status": {
             "kind": "current"
           }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://lightring.ai/",
+          "quote": "English Français French",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
         }
       ],
       "contact": [
@@ -16790,18 +16850,6 @@
       ],
       "data": [
         {
-          "value": "Hosted on AWS in the US (us-east-1)",
-          "mark": {
-            "kind": "elsewhere"
-          },
-          "url": "https://withmantle.com/resources/for-ai-assistants",
-          "quote": "Tier 4 cloud infrastructure (AWS us-east-1)",
-          "checkedAt": "2026-12-29",
-          "status": {
-            "kind": "current"
-          }
-        },
-        {
           "value": "May be stored anywhere, including the US and Canada",
           "mark": {
             "kind": "partly"
@@ -16813,6 +16861,18 @@
             "kind": "changed",
             "was": "stored anywhere in the world, including, but not limited to, the United States, Canada",
             "on": "2026-12-29"
+          }
+        },
+        {
+          "value": "On Google Cloud, in the US Central region",
+          "mark": {
+            "kind": "elsewhere"
+          },
+          "url": "https://withmantle.com/security",
+          "quote": "Mantle is hosted in the US Central region",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
           }
         }
       ],
@@ -17035,9 +17095,9 @@
       ],
       "law": [
         {
-          "value": "PIPEDA and CRTC privacy rules",
+          "value": "PIPEDA, CRTC privacy rules, and the GDPR for some operations",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://www.telus.com/en/about/privacy/commitment?linktype=cookies_notice_banner",
           "quote": "Personal Information Protection and Electronic Documents Act",
@@ -18426,7 +18486,32 @@
       "data": [],
       "models": [],
       "law": [],
-      "languages": [],
+      "languages": [
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://www.bdo.ca/contact",
+          "quote": "Events & Webinars Client Portal Français",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "en",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://www.bdo.ca/contact",
+          "quote": "Careers Locations Events & Webinars",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "contact": [
         {
           "value": "Contact form only, no phone or email shown",
@@ -18501,9 +18586,9 @@
       "models": [],
       "law": [
         {
-          "value": "PIPEDA and provincial privacy laws",
+          "value": "PIPEDA, provincial privacy laws, the GDPR and California's CCPA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://beamdata.ai/privacy-policy/",
           "quote": "PIPEDA and other Canadian provincial privacy laws.",
@@ -18758,7 +18843,32 @@
         }
       ],
       "models": [],
-      "law": [],
+      "law": [
+        {
+          "value": "Canada's Privacy Commissioner (no act named)",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://botler.com/privacy-policy",
+          "quote": "you may contact the Office of the Privacy Commissioner of Canada",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "The GDPR and California's CCPA",
+          "mark": {
+            "kind": "elsewhere"
+          },
+          "url": "https://botler.com/security",
+          "quote": "Our controls align with common frameworks such as SOC 2, ISO 27001, GDPR, and CCPA",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "languages": [
         {
           "value": "en",
@@ -18787,19 +18897,19 @@
       ],
       "contact": [
         {
-          "value": "Toll-free phone, email and Gatineau address",
+          "value": "legal@botler.com (email)",
           "mark": {
-            "kind": "canadian"
+            "kind": "notStated"
           },
           "url": "https://botler.com/privacy-policy",
-          "quote": "Toll-free: 1-800-282-1376",
-          "checkedAt": "2026-12-29",
+          "quote": "please contact us at legal@botler.com",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
           "reach": "generalLine",
           "name": null,
-          "phone": "8002821376"
+          "phone": null
         }
       ]
     }
@@ -18902,6 +19012,18 @@
           "url": "https://www.cloudthrill.ca/",
           "quote": "CloudThrill is focused on providing Cloud AI & DevOps consulting services to clients looking to maximize their Cloud/Hybrid estate.",
           "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://cloudthrill.ai/",
+          "quote": "Tailored services (EN/FR)",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -19251,6 +19373,18 @@
           "status": {
             "kind": "current"
           }
+        },
+        {
+          "value": "en",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://explorance.com/",
+          "quote": "Its machine learning models are trained on student comments annotated by people",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
         }
       ],
       "contact": [
@@ -19561,9 +19695,9 @@
       "models": [],
       "law": [
         {
-          "value": "Quebec's private-sector privacy act",
+          "value": "Quebec's private-sector privacy act, the GDPR, and California and Virginia law",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://levio.ca/politique-de-confidentialite/",
           "quote": "RÈGLES APPLICABLES AUX PERSONNES CONCERNÉES PAR LES RENSEIGNEMENTS PERSONNELS RÉGIS PAR LA LPRPSP (QUÉBEC, CANADA)",
@@ -19989,13 +20123,13 @@
     "facts": {
       "owner": [
         {
-          "value": "Built in Canada; owner not stated",
+          "value": "Run by iicontent Inc.; owner not stated",
           "mark": {
             "kind": "notStated"
           },
-          "url": "https://publicus.ai/about",
-          "quote": "© 2026 Publicus Technologies Inc. All rights reserved. Built in Canada.",
-          "checkedAt": "2026-12-29",
+          "url": "https://publicus.ai/privacy-policy",
+          "quote": "Publicus is a Canadian government-procurement intelligence platform operated by iicontent Inc.",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -20291,9 +20425,9 @@
       "models": [],
       "law": [
         {
-          "value": "PIPEDA, for people in Canada",
+          "value": "PIPEDA, Québec's Law 25, the GDPR and California's CCPA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://www.samdesk.io/privacy",
           "quote": "If you are located in Canada, you have rights under the Personal Information Protection and Electronic Documents Act (PIPEDA)",
@@ -20437,13 +20571,13 @@
       ],
       "data": [
         {
-          "value": "Stored in countries where Blue J and its providers operate; location not stated",
+          "value": "In the US (AWS, North Virginia)",
           "mark": {
-            "kind": "notStated"
+            "kind": "elsewhere"
           },
-          "url": "https://www.bluej.com/privacy-notice",
-          "quote": "may be transferred to and stored in countries outside of the jurisdiction you are in where we and our third-party service providers have operations",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.bluej.com/security",
+          "quote": "All data is stored and processed in the United States in the AWS us-east-1 North Virginia region",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -20452,9 +20586,9 @@
       "models": [],
       "law": [
         {
-          "value": "PIPEDA applies to personal data Blue J collects in Canada",
+          "value": "PIPEDA in Canada, and the GDPR",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://www.bluej.com/privacy-notice",
           "quote": "Personal data, as defined in the Personal Information Protection and Electronic Documents Act (“PIPEDA”) will be collected, stored, used, and/or processed by Blue J in accordance with Blue J’s obligations under PIPEDA.",
@@ -20480,19 +20614,19 @@
       ],
       "contact": [
         {
-          "value": "info@bluej.com (email only)",
+          "value": "Toll-free line, email and Toronto address",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://www.bluej.com/privacy-notice",
-          "quote": "please contact us by email at info@bluej.com",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.bluej.com/",
+          "quote": "Canada 225 King Street West, Suite 1405 Toronto, Ontario M5V 3M2",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
           "reach": "generalLine",
           "name": null,
-          "phone": null
+          "phone": "8006076105"
         }
       ]
     }
@@ -20633,7 +20767,7 @@
       ],
       "law": [
         {
-          "value": "California's privacy law",
+          "value": "California's CCPA and the GDPR",
           "mark": {
             "kind": "elsewhere"
           },
@@ -20654,6 +20788,18 @@
           "url": "https://cohere.com/about",
           "quote": "From Toronto startup to enterprise AI",
           "checkedAt": "2026-12-29",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://cohere.com/fr",
+          "quote": "IA pour les entreprises : privée, sécurisée et personnalisable",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -21301,13 +21447,13 @@
       ],
       "data": [
         {
-          "value": "Stored in Canada",
+          "value": "In Canada; some may be held briefly in the US",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
-          "url": "https://www.mutuohealth.com/faq",
-          "quote": "AutoScribe stores data in Canada.",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.mutuohealth.com/privacy-policy",
+          "quote": "All data is retained in Canada; however, information may need to be processed and temporarily stored in the United States",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -21562,13 +21708,13 @@
       ],
       "data": [
         {
-          "value": "Shared with group companies and suppliers worldwide",
+          "value": "In the US, Canada or other countries",
           "mark": {
-            "kind": "elsewhere"
+            "kind": "partly"
           },
-          "url": "https://www.hopper.com/legal/privacy-policy",
-          "quote": "Hopper shares information globally within the Hopper Companies",
-          "checkedAt": "2026-12-29",
+          "url": "https://hopper.com/legal/privacy-policy",
+          "quote": "third-party data processors located in the United States, Canada, or other countries outside of where you live",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -21813,7 +21959,7 @@
         {
           "value": "May be stored in any country where partners are based",
           "mark": {
-            "kind": "elsewhere"
+            "kind": "notStated"
           },
           "url": "https://www.benchsci.com/legal/privacy",
           "quote": "information we collect may be transferred to, stored, and processed in any country or territory",
@@ -21839,13 +21985,13 @@
       ],
       "law": [
         {
-          "value": "Section for residents of the EU, UK, EEA or Canada",
+          "value": "The GDPR and California's CCPA",
           "mark": {
-            "kind": "partly"
+            "kind": "elsewhere"
           },
-          "url": "https://www.benchsci.com/legal/privacy",
-          "quote": "This section only applies if you are a resident of a member state of the European Union (EU), the United Kingdom, the European Economic Area (EEA), or Canada.",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.benchsci.com/security",
+          "quote": "compliant with GDPR, CCPA, and applicable US state privacy laws",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -22260,7 +22406,20 @@
           }
         }
       ],
-      "law": [],
+      "law": [
+        {
+          "value": "Canadian law (no act named)",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://avidbots.com/privacy-policy",
+          "quote": "It complies with Canadian law and with the laws of all jurisdictions of which we are aware",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "languages": [
         {
           "value": "en",
@@ -22555,13 +22714,13 @@
       ],
       "law": [
         {
-          "value": "Separate rights notes for Canada, US, EU, Brazil and Australia",
+          "value": "PIPEDA, the GDPR and the US FCRA",
           "mark": {
             "kind": "partly"
           },
-          "url": "https://certn.co/us/privacy-policy/",
-          "quote": "For residents of specific jurisdictions (Canada, US, EU, Brazil, Australia)",
-          "checkedAt": "2026-12-29",
+          "url": "https://certn.co/security/",
+          "quote": "in compliance with applicable regulations (e.g. PIPEDA, GDPR, FCRA)",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -22670,13 +22829,13 @@
       ],
       "law": [
         {
-          "value": "Rights for EEA, UK and Canada residents",
+          "value": "PIPEDA and the GDPR",
           "mark": {
             "kind": "partly"
           },
-          "url": "https://klue.com/privacy",
-          "quote": "if you are a citizen or resident of the European Economic Area, United Kingdom, or Canada",
-          "checkedAt": "2026-12-29",
+          "url": "https://klue.com/product/security",
+          "quote": "Klue is headquartered in Canada and is subject to the Personal Information Protection and Electronic Documents Act (PIPEDA)",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -23095,9 +23254,9 @@
       ],
       "law": [
         {
-          "value": "Canadian rights under PIPEDA",
+          "value": "PIPEDA, the GDPR and California's CCPA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://solink.com/legal/privacy-policy/",
           "quote": "pursuant to Canada’s Personal Information Protection and Electronic Documents Act (PIPEDA)",
@@ -23651,13 +23810,13 @@
     "facts": {
       "owner": [
         {
-          "value": "Shopify Inc.; owner not stated",
+          "value": "Canadian company; ownership not stated",
           "mark": {
             "kind": "notStated"
           },
           "url": "https://www.shopify.com/ca/legal/privacy",
-          "quote": "Shopify Inc.",
-          "checkedAt": "2026-12-29",
+          "quote": "We are a Canadian company, but we work with and process data about individuals across the world",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -24051,17 +24210,17 @@
       ],
       "contact": [
         {
-          "value": "Contact form; call with an engineer",
+          "value": "Email and Toronto address",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://www.getlimina.ai/en/contact-us",
-          "quote": "Tell Us What You Need",
-          "checkedAt": "2026-11-15",
+          "url": "https://www.getlimina.ai/en/privacy-policy",
+          "quote": "info@private-ai.com Mailing Address 366 Adelaide St W, Toronto, ON M5V 1R9",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
-          "reach": "contactPage",
+          "reach": "generalLine",
           "name": null,
           "phone": null
         }
@@ -24236,13 +24395,13 @@
       ],
       "law": [
         {
-          "value": "Quebec law and federal laws of Canada",
+          "value": "The GDPR, where it applies",
           "mark": {
-            "kind": "notStated"
+            "kind": "elsewhere"
           },
           "url": "https://konpanion.ai/privacy",
-          "quote": "This Privacy Policy is governed by the laws of the Province of Quebec and the applicable federal laws of Canada.",
-          "checkedAt": "2026-11-15",
+          "quote": "Where the GDPR applies, legal bases include performance of a contract",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -24276,18 +24435,18 @@
       ],
       "contact": [
         {
-          "value": "Contact form",
+          "value": "Privacy officer David Rouxel, CEO, by email",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://konpanion.ai/contact",
-          "quote": "Tell us about your project, partnership or idea. We'll get back to you quickly.",
-          "checkedAt": "2026-11-15",
+          "url": "https://konpanion.ai/privacy",
+          "quote": "Privacy officer: David Rouxel, Chief Executive Officer. Postal address: 1004-71, rue Duke, Montréal",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
-          "reach": "contactPage",
-          "name": null,
+          "reach": "person",
+          "name": "David Rouxel",
           "phone": null
         }
       ]
@@ -24376,17 +24535,17 @@
       ],
       "contact": [
         {
-          "value": "inquiries@latentsense.ai (email only)",
+          "value": "Email and Vancouver address",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://www.latentsense.ai/privacy-policy",
-          "quote": "please contact us at inquiries@latentsense.ai",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.latentsense.ai",
+          "quote": "112 -970 Burrard Street, Unit 1330, Vancouver, BC V6Z 2R4, Canada",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
-          "reach": "contactPage",
+          "reach": "generalLine",
           "name": null,
           "phone": null
         }
@@ -24963,17 +25122,17 @@
       ],
       "contact": [
         {
-          "value": "contact@nebulablock.com (email only)",
+          "value": "Email and Montréal address",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://www.nebulablock.com/privacy",
-          "quote": "contact@nebulablock.com",
-          "checkedAt": "2026-11-15",
+          "url": "https://www.nebulablock.com",
+          "quote": "5311 Blvd. De Maisonneuve Ouest Montreal, QC, H4A 1Z5",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
-          "reach": "contactPage",
+          "reach": "generalLine",
           "name": null,
           "phone": null
         }
@@ -26050,9 +26209,9 @@
       ],
       "law": [
         {
-          "value": "Québec's Law 25 and PIPEDA",
+          "value": "Québec's Law 25, PIPEDA, the GDPR and the US HIPAA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://amical-ai.com/compliance",
           "quote": "Amical complies with Law 25 (Quebec) and the Personal Information Protection and Electronic Documents Act (PIPEDA)",
@@ -26860,13 +27019,13 @@
       ],
       "contact": [
         {
-          "value": "info@landlogic.ai and a toll-free line",
+          "value": "Toll-free line, email and Richmond Hill address",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
           "url": "https://www.landlogic.ai/contact",
-          "quote": "info@landlogic.ai +1 844 866 8275",
-          "checkedAt": "2026-12-31",
+          "quote": "info@landlogic.ai +1 844 866 8275 95 Mural St. Suite 202A Richmond Hill",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
@@ -26964,9 +27123,9 @@
       "models": [],
       "law": [
         {
-          "value": "PHIPA and PIPEDA",
+          "value": "PHIPA, PIPEDA and the US HIPAA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://medmehealth.com/ca/home",
           "quote": "PHIPA / PIPEDA-compliant data storage",
@@ -27062,7 +27221,20 @@
         }
       ],
       "models": [],
-      "law": [],
+      "law": [
+        {
+          "value": "Québec's privacy regulator (no act named)",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://moov.ai/en/privacy-policy/",
+          "quote": "forms for submitting rectification requests are available on the Commission d’accès à l’information website",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "languages": [
         {
           "value": "en",
@@ -27460,13 +27632,13 @@
       ],
       "data": [
         {
-          "value": "Kept in Canada",
+          "value": "In Canada; some providers are in the US or other countries",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://www.playspace.health/terms/privacy-policy",
-          "quote": "User data collected through the PlaySpace platform is securely stored on encrypted cloud servers in Canada.",
-          "checkedAt": "2026-12-29",
+          "quote": "Some of our service providers operate in the United States or other countries. This means your personal information may be stored or processed outside of Canada",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -27961,6 +28133,18 @@
           "status": {
             "kind": "current"
           }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://www.aviron.ai/",
+          "quote": "About Us Careers Blog EN FR",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
         }
       ],
       "contact": [
@@ -28022,13 +28206,13 @@
       ],
       "data": [
         {
-          "value": "Stored in Canada (AWS)",
+          "value": "In Canada (AWS); suppliers may process it abroad, including in the US",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://axify.io/privacy-policy",
-          "quote": "We use Amazon Web Services to host our Services and store your personal data. The servers are located in Canada.",
-          "checkedAt": "2026-12-29",
+          "quote": "The servers are located in Canada. However, our suppliers and third parties may process your personal data internationally, including in the United States",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -28037,9 +28221,9 @@
       "models": [],
       "law": [
         {
-          "value": "Canadian privacy law (OPC)",
+          "value": "Québec's Bill 25, Canadian privacy law (OPC) and the GDPR",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://axify.io/privacy-policy",
           "quote": "If you are located in Canada, note that the Office of the Privacy Commissioner of Canada",
@@ -28220,7 +28404,20 @@
           }
         }
       ],
-      "models": [],
+      "models": [
+        {
+          "value": "In the region the customer picks: North America, the EU or global",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://baianalytics.com/privacy-policy/",
+          "quote": "A customer's primary storage and processing environment is selected during contracting or provisioning",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "law": [
         {
           "value": "The GDPR (EU and UK)",
@@ -28306,13 +28503,13 @@
     "facts": {
       "owner": [
         {
-          "value": "BioTwin Holding International (parent); BioTwin Canada Inc.",
+          "value": "BioTwin Holding International, of Québec City (its parent)",
           "mark": {
-            "kind": "elsewhere"
+            "kind": "canadian"
           },
           "url": "https://biotwin.ai/policies#privacy",
-          "quote": "BioTwin Holding International (\"BioTwin Holding\") is the parent company of the group. It owns BioTwin Canada Inc. and BioTwin Limited (UAE)",
-          "checkedAt": "2026-12-29",
+          "quote": "BioTwin Holding International: 1405, boulevard du Parc-Technologique, Québec (Québec) G1P 4P5 Canada",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -28832,6 +29029,18 @@
           "status": {
             "kind": "current"
           }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://www.chronhr.com/",
+          "quote": "Integrations Security Africa Pilot FR",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
         }
       ],
       "contact": [
@@ -29037,17 +29246,17 @@
       ],
       "contact": [
         {
-          "value": "support@d2type.com (email)",
+          "value": "Email and Vancouver address",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
           "url": "https://www.d2type.com/privacy-policy",
-          "quote": "Rights request channel: support@d2type.com",
-          "checkedAt": "2026-12-29",
+          "quote": "Mailing address: 2688 West Mall, Vancouver, BC, Canada",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
-          "reach": "contactPage",
+          "reach": "generalLine",
           "name": null,
           "phone": null
         }
@@ -29208,9 +29417,9 @@
       "models": [],
       "law": [
         {
-          "value": "PIPEDA",
+          "value": "PIPEDA, and US state laws including California's CCPA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://www.escapingfrogs.ca/privacy",
           "quote": "Escaping Frogs™ complies with PIPEDA (federal)",
@@ -29307,9 +29516,9 @@
       "models": [],
       "law": [
         {
-          "value": "Loi 25 (Québec) and Canadian privacy principles",
+          "value": "Loi 25 (Québec), Canadian privacy principles and the GDPR",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://www.eurekaconcept.com/politique-de-confidentialite/",
           "quote": "notamment la Loi 25 au Québec, les principes canadiens de protection des renseignements personnels",
@@ -29501,7 +29710,20 @@
     "products": [],
     "facts": {
       "owner": [],
-      "data": [],
+      "data": [
+        {
+          "value": "On your premises, in a private cloud or air-gapped",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://www.findora.ai/about",
+          "quote": "On-Premise • Private Cloud • Air-Gapped",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "models": [],
       "law": [],
       "languages": [
@@ -29563,9 +29785,9 @@
       "models": [],
       "law": [
         {
-          "value": "Law 25 (Québec) and PIPEDA",
+          "value": "Law 25 (Québec), PIPEDA, the GDPR and California's CCPA",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://gallea.ca/en/privacy",
           "quote": "we are subject to Quebec's Law 25",
@@ -29655,13 +29877,13 @@
       "models": [],
       "law": [
         {
-          "value": "Says it meets HIPAA, the US health privacy law",
+          "value": "Says it meets HIPAA; a review under Ontario's PHIPA is under way",
           "mark": {
-            "kind": "elsewhere"
+            "kind": "partly"
           },
-          "url": "https://doe.care",
-          "quote": "HIPAA compliant.",
-          "checkedAt": "2026-12-29",
+          "url": "https://doe.care/security",
+          "quote": "a privacy impact assessment under Ontario's PHIPA",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -29761,9 +29983,9 @@
       ],
       "law": [
         {
-          "value": "Follows PIPEDA, Canada's privacy law",
+          "value": "PIPEDA, provincial privacy laws and the GDPR",
           "mark": {
-            "kind": "canadian"
+            "kind": "partly"
           },
           "url": "https://lab.cloud/privacy",
           "quote": "This policy is designed to comply with Canadian privacy laws, including the federal Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy legislation.",
@@ -29865,13 +30087,13 @@
       ],
       "models": [
         {
-          "value": "Builds custom models trained on the client's data; outside models not named",
+          "value": "Uses Anthropic's Claude, which may run in the US",
           "mark": {
-            "kind": "notStated"
+            "kind": "elsewhere"
           },
-          "url": "https://pinesolutions.ca/en/services/artificial-intelligence/",
-          "quote": "AI software and predictive models trained on your data.",
-          "checkedAt": "2026-12-29",
+          "url": "https://pinesolutions.ca/en/privacy-policy/",
+          "quote": "Anthropic (Claude): artificial intelligence that helps Pine handle your requests, in the United States",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
