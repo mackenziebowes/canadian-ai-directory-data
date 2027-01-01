@@ -58,9 +58,9 @@
     }
   },
   {
-    "name": "Aime Intelligence",
+    "name": "AIME Intelligence",
     "slug": "aime-intelligence",
-    "site": "https://www.aime.info/en/",
+    "site": "https://www.aimeintelligence.com/",
     "profile": {
       "business_type": "Consulting",
       "sector": "AI Services",
@@ -76,69 +76,72 @@
         "checkedAt": "2026-10-21"
       }
     ],
-    "jobsBoard": "https://www.aime.info/en/jobs/",
-    "newsroom": "https://www.aime.info/blog/en/",
-    "readAt": "2026-11-15",
+    "jobsBoard": null,
+    "newsroom": null,
+    "readAt": "2026-12-31",
     "products": [],
     "facts": {
       "owner": [
         {
-          "value": "Berlin-based",
+          "value": "Veteran-owned small business, origin Canada",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://www.aime.info/en/",
-          "quote": "AIME GmbH Marienburger Str. 1 10405 Berlin Germany",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.aimeintelligence.com/",
+          "quote": "Veteran-owned small business Origin Canada",
+          "checkedAt": "2026-12-31",
           "status": {
             "kind": "current"
           }
         }
       ],
-      "data": [
+      "data": [],
+      "models": [
         {
-          "value": "Hosted in Germany",
+          "value": "On your own hardware if you choose",
           "mark": {
-            "kind": "elsewhere"
+            "kind": "partly"
           },
-          "url": "https://www.aime.info/en/",
-          "quote": "GDPR compliant, hosted in Germany",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.aimeintelligence.com/",
+          "quote": "Builds can run entirely on your own hardware",
+          "checkedAt": "2026-12-31",
           "status": {
             "kind": "current"
           }
         }
       ],
-      "models": [],
-      "law": [
-        {
-          "value": "GDPR (EU)",
-          "mark": {
-            "kind": "elsewhere"
-          },
-          "url": "https://www.aime.info/en/privacy/",
-          "quote": "Art. 6 Para. 1 lit. f) GDPR",
-          "checkedAt": "2026-12-29",
-          "status": {
-            "kind": "current"
-          }
-        }
-      ],
+      "law": [],
       "languages": [
         {
           "value": "en",
           "mark": {
             "kind": "partly"
           },
-          "url": "https://www.aime.info/en/privacy/",
-          "quote": "English Deutsch",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.aimeintelligence.com/",
+          "quote": "Bring the problem. I build the system.",
+          "checkedAt": "2026-12-31",
           "status": {
             "kind": "current"
           }
         }
       ],
-      "contact": []
+      "contact": [
+        {
+          "value": "Mani Mehramooz, Principal",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://www.aimeintelligence.com/",
+          "quote": "Mani Mehramooz, Principal",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "person",
+          "name": "Mani Mehramooz",
+          "phone": null
+        }
+      ]
     }
   },
   {
@@ -614,51 +617,6 @@
           "phone": null
         }
       ]
-    }
-  },
-  {
-    "name": "Hekara.AI",
-    "slug": "hekara-ai",
-    "site": "https://www.hikara.ai/",
-    "profile": {
-      "business_type": "Consulting",
-      "sector": "AI Services",
-      "stage": "Midsize",
-      "hq": "Ottawa",
-      "province": "ON"
-    },
-    "listings": [
-      {
-        "name": "the Government of Canada",
-        "title": "Government of Canada list of interested AI suppliers",
-        "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/advancing-ai/list-interested-artificial-intelligence-ai-suppliers.html",
-        "checkedAt": "2026-10-21"
-      }
-    ],
-    "jobsBoard": null,
-    "newsroom": "https://blogs.hikara.ai/",
-    "readAt": "2026-11-15",
-    "products": [],
-    "facts": {
-      "owner": [],
-      "data": [],
-      "models": [],
-      "law": [],
-      "languages": [
-        {
-          "value": "en",
-          "mark": {
-            "kind": "partly"
-          },
-          "url": "https://www.hikara.ai/",
-          "quote": "Hikara is an AI-powered hiring platform built for fast-growing teams.",
-          "checkedAt": "2026-11-12",
-          "status": {
-            "kind": "current"
-          }
-        }
-      ],
-      "contact": []
     }
   },
   {
@@ -1192,7 +1150,7 @@
   {
     "name": "Mash",
     "slug": "mash",
-    "site": "https://themash.ca/",
+    "site": "https://mash.com/",
     "profile": {
       "business_type": "Software",
       "sector": "AI Services",
@@ -1208,28 +1166,96 @@
         "checkedAt": "2026-10-21"
       }
     ],
-    "jobsBoard": null,
+    "jobsBoard": "https://mash.com/careers/",
     "newsroom": null,
-    "readAt": null,
+    "readAt": "2026-12-31",
     "products": [],
     "facts": {
-      "owner": [],
-      "data": [],
+      "owner": [
+        {
+          "value": "Toronto company; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://mash.com/privacy-policy/",
+          "quote": "Mash is provided by 12845393 Canada Inc. (d/b/a Mash), 333 Bay Street, Suite 2400, Toronto",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "In the US and Canada",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://mash.com/privacy-policy/",
+          "quote": "In the United States and Canada, and with our service providers",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "models": [],
-      "law": [],
-      "languages": [],
-      "contact": []
+      "law": [
+        {
+          "value": "PIPEDA, provincial and US state law",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://mash.com/privacy-policy/",
+          "quote": "Personal Information Protection Act applies to us in place of PIPEDA",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://mash.com/",
+          "quote": "Mash AI assistant for people, tasks, remembering everything",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "contact@mash.com and a Toronto office",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://mash.com/contact/",
+          "quote": "HQ 68 Claremont St Toronto, Ontario",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
     }
   },
   {
     "name": "Meterra Technology Inc.",
     "slug": "meterra-technology-inc",
-    "site": "https://meterrasystems.com/",
+    "site": "https://www.meterra.ai/",
     "profile": {
-      "business_type": "Software",
+      "business_type": "Consulting",
       "sector": "AI Services",
       "stage": "Startup",
-      "hq": "Richmond Hill",
+      "hq": "Toronto",
       "province": "ON"
     },
     "listings": [
@@ -1240,20 +1266,20 @@
         "checkedAt": "2026-10-21"
       }
     ],
-    "jobsBoard": "https://meterrasystems.com/careers/",
-    "newsroom": null,
-    "readAt": "2026-11-15",
+    "jobsBoard": null,
+    "newsroom": "https://www.meterra.ai/blog",
+    "readAt": "2026-12-31",
     "products": [],
     "facts": {
       "owner": [
         {
-          "value": "Based in Utah, USA",
+          "value": "Toronto office; owner not stated",
           "mark": {
             "kind": "notStated"
           },
-          "url": "https://meterrasystems.com/careers/",
-          "quote": "We are based in Utah and work with ranches, farms, and small towns across the country.",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.meterra.ai/privacy-policy",
+          "quote": "18 King Street East, Suite 1400, Toronto, ON M5C 1C4, Canada",
+          "checkedAt": "2026-12-31",
           "status": {
             "kind": "current"
           }
@@ -1268,31 +1294,29 @@
           "mark": {
             "kind": "partly"
           },
-          "url": "https://meterrasystems.com/",
-          "quote": "Remote Water Monitoring for Farms, Ranches, and Water Systems. Skip the drive.",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.meterra.ai/",
+          "quote": "AI that actually runs.",
+          "checkedAt": "2026-12-31",
           "status": {
-            "kind": "changed",
-            "was": "Remote Water Monitoring for Farms, Ranches, and Water Systems. Skip the drive.",
-            "on": "2026-12-29"
+            "kind": "current"
           }
         }
       ],
       "contact": [
         {
-          "value": "Utah phone line",
+          "value": "Toronto phone line",
           "mark": {
-            "kind": "elsewhere"
+            "kind": "canadian"
           },
-          "url": "https://meterrasystems.com/",
-          "quote": "Call (385) 534-8200",
-          "checkedAt": "2026-12-29",
+          "url": "https://www.meterra.ai/privacy-policy",
+          "quote": "+1 647 529 9836",
+          "checkedAt": "2026-12-31",
           "status": {
             "kind": "current"
           },
           "reach": "generalLine",
           "name": null,
-          "phone": "3855348200"
+          "phone": "6475299836"
         }
       ]
     }
@@ -2720,11 +2744,11 @@
     }
   },
   {
-    "name": "Donno Services Inc.",
+    "name": "Dunno Services Inc.",
     "slug": "donno-services-inc",
-    "site": "https://www.dono.consulting/",
+    "site": "https://dunnoservicesinc.com/",
     "profile": {
-      "business_type": "Software",
+      "business_type": "Consulting",
       "sector": "AI Services",
       "stage": "Startup",
       "hq": "Calgary",
@@ -2738,12 +2762,25 @@
         "checkedAt": "2026-10-21"
       }
     ],
-    "jobsBoard": "https://www.dono.consulting/",
+    "jobsBoard": null,
     "newsroom": null,
-    "readAt": "2026-11-15",
+    "readAt": "2026-12-31",
     "products": [],
     "facts": {
-      "owner": [],
+      "owner": [
+        {
+          "value": "Calgary-based; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://dunnoservicesinc.com/about",
+          "quote": "Calgary-based technology solutions and IT services company",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "data": [],
       "models": [],
       "law": [],
@@ -2753,17 +2790,31 @@
           "mark": {
             "kind": "partly"
           },
-          "url": "https://www.dono.consulting/",
-          "quote": "It's not just about the numbers, we know what your business needs.",
-          "checkedAt": "2026-12-29",
+          "url": "https://dunnoservicesinc.com/",
+          "quote": "Managed IT, cybersecurity and technology solutions.",
+          "checkedAt": "2026-12-31",
           "status": {
-            "kind": "changed",
-            "was": "It's not just about the numbers, we know what your business needs.",
-            "on": "2026-12-29"
+            "kind": "current"
           }
         }
       ],
-      "contact": []
+      "contact": [
+        {
+          "value": "Calgary phone line",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://dunnoservicesinc.com/",
+          "quote": "+1 587 885 7719",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": "5878857719"
+        }
+      ]
     }
   },
   {
@@ -13906,7 +13957,7 @@
   {
     "name": "Wirespeed Networks Inc.",
     "slug": "wirespeed-networks-inc",
-    "site": "https://wirespeed.co/",
+    "site": "https://wirespeednetworks.com/",
     "profile": {
       "business_type": "Software",
       "sector": "AI Solutions - General",
@@ -13922,41 +13973,13 @@
         "checkedAt": "2026-10-21"
       }
     ],
-    "jobsBoard": "https://jobs.gusto.com/boards/wirespeed-f6eb1145-09d8-4382-84ed-67b29bfc30bf",
-    "newsroom": "https://wirespeed.co/posts",
-    "readAt": "2026-11-16",
+    "jobsBoard": null,
+    "newsroom": null,
+    "readAt": "2026-12-31",
     "products": [],
     "facts": {
-      "owner": [
-        {
-          "value": "Acquired by Coalition (cyber insurance) in November 2025; country not stated",
-          "mark": {
-            "kind": "notStated"
-          },
-          "url": "https://wirespeed.co/about",
-          "quote": "Acquired by Coalition, the largest dedicated cyber insurance company globally.",
-          "checkedAt": "2026-11-16",
-          "status": {
-            "kind": "current"
-          }
-        }
-      ],
-      "data": [
-        {
-          "value": "Mostly in AWS US services (Coalition)",
-          "mark": {
-            "kind": "elsewhere"
-          },
-          "url": "https://www.coalitioninc.com/legal/privacy",
-          "quote": "Most data storage locations are within AWS-US services.",
-          "checkedAt": "2026-12-29",
-          "status": {
-            "kind": "changed",
-            "was": "Most data storage locations are within AWS-US services.",
-            "on": "2026-12-29"
-          }
-        }
-      ],
+      "owner": [],
+      "data": [],
       "models": [],
       "law": [],
       "languages": [
@@ -13965,9 +13988,9 @@
           "mark": {
             "kind": "partly"
           },
-          "url": "https://wirespeed.co/",
-          "quote": "The world's fastest agentic SOC from the world's leading provider of cyber insurance.",
-          "checkedAt": "2026-11-16",
+          "url": "https://wirespeednetworks.com/",
+          "quote": "WireSpeed visualizations tell your data's story.",
+          "checkedAt": "2026-12-31",
           "status": {
             "kind": "current"
           }
@@ -13975,19 +13998,17 @@
       ],
       "contact": [
         {
-          "value": "Privacy email (Coalition's Data Protection Officer)",
+          "value": "Contact form",
           "mark": {
             "kind": "notStated"
           },
-          "url": "https://www.coalitioninc.com/legal/privacy",
-          "quote": "privacy@coalitioninc.com",
-          "checkedAt": "2026-12-29",
+          "url": "https://wirespeednetworks.com/",
+          "quote": "Contact Form:",
+          "checkedAt": "2026-12-31",
           "status": {
-            "kind": "changed",
-            "was": "privacy@coalitioninc.com",
-            "on": "2026-12-29"
+            "kind": "current"
           },
-          "reach": "generalLine",
+          "reach": "contactPage",
           "name": null,
           "phone": null
         }
