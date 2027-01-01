@@ -31423,5 +31423,98 @@
         }
       ]
     }
+  },
+  {
+    "name": "Next Aura Labs",
+    "slug": "next-aura-labs",
+    "site": "https://nextauralabs.com/",
+    "profile": {
+      "business_type": "Consulting",
+      "sector": "AI automation and custom apps",
+      "stage": "Startup",
+      "hq": "Peterborough",
+      "province": "ON"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": "https://nextauralabs.com/insights",
+    "readAt": "2027-01-01",
+    "products": [],
+    "facts": {
+      "owner": [
+        {
+          "value": "An independent studio in Peterborough, Ontario; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://nextauralabs.com/privacy",
+          "quote": "is an independent software studio in Peterborough, Ontario, Canada.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "Service providers may process information in Canada or elsewhere",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://nextauralabs.com/privacy",
+          "quote": "Service providers may process information in Canada or other jurisdictions.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [],
+      "law": [
+        {
+          "value": "Terms governed by Ontario law (no privacy act named)",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://nextauralabs.com/terms",
+          "quote": "These terms are governed by the laws of Ontario and the applicable laws of Canada",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://nextauralabs.com/",
+          "quote": "Mobile app development and AI automation in Peterborough and Grande Prairie.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "Peterborough phone line",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://nextauralabs.com/contact",
+          "quote": "705-933-8389",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": "7059338389"
+        }
+      ]
+    }
   }
 ]
