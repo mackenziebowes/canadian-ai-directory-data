@@ -29889,5 +29889,165 @@
         }
       ]
     }
+  },
+  {
+    "name": "Nipux",
+    "slug": "nipux",
+    "site": "https://www.nipux.com/",
+    "profile": {
+      "business_type": "Model or API",
+      "sector": "AI Models",
+      "stage": "Startup",
+      "hq": "Toronto",
+      "province": "ON"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": "https://www.nipux.com/blog",
+    "readAt": "2026-12-31",
+    "products": [
+      {
+        "name": "Blitz-1",
+        "url": "https://www.nipux.com/blog/blitz-1",
+        "group": "model",
+        "alternativeTo": [
+          "ChatGPT"
+        ],
+        "does": {
+          "value": "A language model that writes whole blocks of text at once, about 700 tokens a second by its own figure",
+          "url": "https://www.nipux.com/",
+          "quote": "It writes whole blocks of text in parallel, at about 700 tokens per second.",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "price": {
+          "value": "US$0.10 per million tokens in, US$0.50 out",
+          "url": "https://www.nipux.com/",
+          "quote": "$0.10 per million tokens in, $0.01 cached, $0.50 out.",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "readAt": "2026-12-31"
+      },
+      {
+        "name": "Nipux Chat",
+        "url": "https://chat.nipux.com/",
+        "group": "chat-writing",
+        "alternativeTo": [
+          "ChatGPT"
+        ],
+        "does": {
+          "value": "A chat that reads the files you attach, makes files and looks things up",
+          "url": "https://www.nipux.com/privacy",
+          "quote": "We store your chats, the files you attach, the files made in them and what the chat remembers about you",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "price": {
+          "value": "Free, with a daily message limit",
+          "url": "https://www.nipux.com/terms",
+          "quote": "The chat is free, with a limit on messages each day.",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "readAt": "2026-12-31"
+      }
+    ],
+    "facts": {
+      "owner": [
+        {
+          "value": "Builds its models in Canada; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://www.nipux.com/blog/pre-seed",
+          "quote": "We’re building diffusion language models here in Canada, with backing from Y Combinator, Garage VC and Velocity Accelerator.",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "API: your text and its answers are not kept",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://app.nipux.com/docs",
+          "quote": "Neither is written down on the way: not in the database, not in the logs.",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Its service providers may process information outside your country, including in the US",
+          "mark": {
+            "kind": "elsewhere"
+          },
+          "url": "https://www.nipux.com/privacy",
+          "quote": "Our service providers may process information outside your country, including in the United States.",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [
+        {
+          "value": "Amazon Web Services; place not named",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://www.nipux.com/privacy",
+          "quote": "Amazon Web Services hosts the computer that Blitz-1 runs on",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://www.nipux.com/",
+          "quote": "It writes whole blocks of text in parallel, at about 700 tokens per second.",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "General email address",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://www.nipux.com/privacy",
+          "quote": "email social@nipux.com from your account address",
+          "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
   }
 ]
