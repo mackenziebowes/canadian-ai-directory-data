@@ -3536,13 +3536,13 @@
     "facts": {
       "owner": [
         {
-          "value": "Registered in San Sebastián, Spain",
+          "value": "Headquartered in Spain, with an office in Canada",
           "mark": {
-            "kind": "notStated"
+            "kind": "elsewhere"
           },
-          "url": "https://multiversecomputing.com/privacy-policy",
-          "quote": "Your personal data will be processed by MULTIVERSE COMPUTING, S.L., an entity with registered office in Donostia-San Sebastián (Gipuzkoa), Paseo Miramón, no 170, 3o-03, registered in the Mercantile Register of Gipuzkoa in volume 2.894, folio 202, page SS-41.659 and with tax identification number B-75218040, (hereinafter, “MULTIVERSE”).",
-          "checkedAt": "2026-12-29",
+          "url": "https://multiversecomputing.com/news/multiverse-computing-publishes-gaupro-research-results-on-quantum-inspired-derivatives-pricing",
+          "quote": "Headquartered in Donostia–San Sebastián, Spain, with offices in the United States, Canada and several European countries",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -12717,7 +12717,7 @@
       "business_type": "Software",
       "sector": "IT Solutions",
       "stage": "Public",
-      "hq": "San Francisco, USA",
+      "hq": "Santa Clara, USA",
       "province": null
     },
     "listings": [
