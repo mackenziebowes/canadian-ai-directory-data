@@ -3331,12 +3331,12 @@
     }
   },
   {
-    "name": "Altercation Company Inc.",
-    "slug": "altercation-company-inc",
-    "site": "https://www.altercation.io/",
+    "name": "Augure (The Altercation Company)",
+    "slug": "augure",
+    "site": "https://augureai.ca/",
     "profile": {
       "business_type": "Software",
-      "sector": "AI Services",
+      "sector": "AI Platform",
       "stage": "Startup",
       "hq": "Toronto",
       "province": "ON"
@@ -3350,19 +3350,48 @@
       }
     ],
     "jobsBoard": null,
-    "newsroom": null,
-    "readAt": "2026-11-15",
-    "products": [],
+    "newsroom": "https://augureai.ca/blog",
+    "readAt": "2027-01-01",
+    "products": [
+      {
+        "name": "Augure",
+        "url": "https://augureai.ca/",
+        "group": "chat-writing",
+        "alternativeTo": [
+          "ChatGPT",
+          "Claude"
+        ],
+        "does": {
+          "value": "A chat that reads your PDFs, does research and drafts memos, on models tuned for Canadian law and policy",
+          "url": "https://augureai.ca/",
+          "quote": "Upload PDFs, run deep research, and draft memos on models tuned for Canadian law and policy",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "price": {
+          "value": "Free to start; Pro from CA$16.67 a month, billed annually",
+          "url": "https://augureai.ca/",
+          "quote": "Free tier · Pro from C$16.67/month billed annually",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "readAt": "2027-01-01"
+      }
+    ],
     "facts": {
       "owner": [
         {
-          "value": "Toronto-based",
+          "value": "Canadian-owned, with its head office in Toronto",
           "mark": {
-            "kind": "notStated"
+            "kind": "canadian"
           },
-          "url": "https://www.altercation.io/",
-          "quote": "Toronto, ON M6J 2M5",
-          "checkedAt": "2026-12-29",
+          "url": "https://augureai.ca/about",
+          "quote": "Canadian-owned, Canadian-operated, headquartered in Toronto.",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -3370,29 +3399,91 @@
       ],
       "data": [
         {
-          "value": "Product Augure: built in Canada, stays in Canada",
+          "value": "Accounts, conversations and documents are stored in Canada",
           "mark": {
             "kind": "canadian"
           },
-          "url": "https://www.altercation.io/",
-          "quote": "Sovereign AI. Built in Canada, stays in Canada.",
-          "checkedAt": "2026-12-29",
+          "url": "https://augureai.ca/privacy",
+          "quote": "Your account records, conversations, documents and other content are stored on Canadian infrastructure.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Payment and email providers in the US hold your contact details",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://augureai.ca/privacy",
+          "quote": "our payment processor receives your name, email address and payment information, and our email provider receives your email address",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
         }
       ],
-      "models": [],
-      "law": [],
+      "models": [
+        {
+          "value": "In Canada first; in the EU as a last resort, unless you choose Canada only",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://augureai.ca/privacy",
+          "quote": "Our European Union partners are used only as a last resort, when no Canadian path can serve a request",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [
+        {
+          "value": "PIPEDA",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://augureai.ca/privacy",
+          "quote": "PIPEDA (Personal Information Protection and Electronic Documents Act)",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Québec's Law 25",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://augureai.ca/privacy",
+          "quote": "Quebec Law 25 (Act to modernize legislative provisions as regards the protection of personal information)",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
       "languages": [
         {
           "value": "en",
           "mark": {
-            "kind": "partly"
+            "kind": "notStated"
           },
-          "url": "https://www.altercation.io/",
-          "quote": "A venture studio & consultancy evolving the relationship between people and what comes next.",
-          "checkedAt": "2026-12-29",
+          "url": "https://augureai.ca/",
+          "quote": "AI built for how Canada works.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "fr",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://augureai.ca/fr",
+          "quote": "L’IA conçue pour la façon dont le Canada travaille.",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           }
@@ -3404,9 +3495,24 @@
           "mark": {
             "kind": "notStated"
           },
-          "url": "https://www.altercation.io/",
-          "quote": "hello@altercation.io",
-          "checkedAt": "2026-12-29",
+          "url": "https://augureai.ca/",
+          "quote": "hello@augureai.ca",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        },
+        {
+          "value": "Toronto office address",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://augureai.ca/about",
+          "quote": "68 Claremont St · Toronto, ON M6J 2M5",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
@@ -31054,6 +31160,260 @@
           "url": "https://www.nipux.com/privacy",
           "quote": "email social@nipux.com from your account address",
           "checkedAt": "2026-12-31",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Vireo (705lab)",
+    "slug": "vireo",
+    "site": "https://runvireo.com/",
+    "profile": {
+      "business_type": "Software",
+      "sector": "Private AI app for Mac and Windows",
+      "stage": "Startup",
+      "hq": "Timmins",
+      "province": "ON"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": null,
+    "readAt": "2027-01-01",
+    "products": [
+      {
+        "name": "Vireo",
+        "url": "https://runvireo.com/",
+        "group": "chat-writing",
+        "alternativeTo": [
+          "ChatGPT",
+          "Claude"
+        ],
+        "does": {
+          "value": "An AI agent that runs on your own Mac or Windows PC and works on your files",
+          "url": "https://runvireo.com/",
+          "quote": "A native Mac and Windows agent powered by open-weight models on your own Apple Silicon or NVIDIA GPU",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "price": {
+          "value": "Free, with no account",
+          "url": "https://runvireo.com/",
+          "quote": "Free · SHA-256 verified updates · No accounts",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        "readAt": "2027-01-01"
+      }
+    ],
+    "facts": {
+      "owner": [
+        {
+          "value": "A one-person Canadian lab in Northern Ontario",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://705lab.ca/",
+          "quote": "705lab. is a one-person Canadian engineering and creative lab in Northern Ontario.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "Stays on your own computer",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://runvireo.com/privacy",
+          "quote": "Every conversation, attachment copy, memory, and skill stays inside your own computer’s file system",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Web searches, weather and model downloads go to outside services; places not named",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://runvireo.com/privacy",
+          "quote": "It never sends your chat history — only what the immediate request requires",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [
+        {
+          "value": "Open models, run on your own computer",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://runvireo.com/privacy",
+          "quote": "It runs open AI models directly on your Mac or Windows PC",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "law": [],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://runvireo.com/",
+          "quote": "Sees images directly with native GPU vision, searches your local folders in a private Documents base",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "General email address",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://705lab.ca/",
+          "quote": "hello@705lab.ca",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Provision",
+    "slug": "provision",
+    "site": "https://provision.com/",
+    "profile": {
+      "business_type": "Software",
+      "sector": "Construction Software",
+      "stage": "Startup",
+      "hq": "Toronto",
+      "province": "ON"
+    },
+    "listings": [],
+    "jobsBoard": "https://provision.com/careers",
+    "newsroom": "https://provision.com/news",
+    "readAt": "2027-01-01",
+    "products": [],
+    "facts": {
+      "owner": [
+        {
+          "value": "Founded in Toronto in 2022; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://provision.com/blog/canadian-gc-ai-adoption-data-residency-security-2026",
+          "quote": "Provision was founded in Toronto in 2022 by a civil engineer and a quantity surveyor.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [
+        {
+          "value": "Personal information may be sent outside Canada",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://provision.com/privacy",
+          "quote": "At times, we may transfer your personal information outside of Canada",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "models": [],
+      "law": [
+        {
+          "value": "PIPEDA, and other federal, state and provincial privacy laws",
+          "mark": {
+            "kind": "partly"
+          },
+          "url": "https://provision.com/privacy",
+          "quote": "designed to comply with Canada’s Personal Information Protection and Electronic Documents Act and other applicable federal, state and provincial privacy laws",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        },
+        {
+          "value": "Terms governed by Ontario law",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://provision.com/terms",
+          "quote": "This Agreement will be governed by the laws of the Province of Ontario.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://provision.com/",
+          "quote": "Review drawings, specs, and contracts in minutes.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "General email address",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://provision.com/contact-us",
+          "quote": "hello@provision.com",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        },
+        {
+          "value": "Toronto office address",
+          "mark": {
+            "kind": "canadian"
+          },
+          "url": "https://provision.com/privacy",
+          "quote": "155 Wellington Street West, 40th Floor Toronto, Ontario M5V 3J7 Canada",
+          "checkedAt": "2027-01-01",
           "status": {
             "kind": "current"
           },
