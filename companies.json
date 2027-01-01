@@ -31516,5 +31516,87 @@
         }
       ]
     }
+  },
+  {
+    "name": "DocsAlot",
+    "slug": "docsalot",
+    "site": "https://docsalot.dev/",
+    "profile": {
+      "business_type": "Software",
+      "sector": "Documentation Software",
+      "stage": "Startup",
+      "hq": "Montréal",
+      "province": "QC"
+    },
+    "listings": [],
+    "jobsBoard": null,
+    "newsroom": "https://docsalot.dev/blog",
+    "readAt": "2027-01-01",
+    "products": [],
+    "facts": {
+      "owner": [
+        {
+          "value": "Made by SlashML; owner not stated",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://slashml.com/about/",
+          "quote": "DocsAlot is our core product.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "data": [],
+      "models": [],
+      "law": [],
+      "languages": [
+        {
+          "value": "en",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://docsalot.dev/",
+          "quote": "A knowledge base that AI agents love to read.",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          }
+        }
+      ],
+      "contact": [
+        {
+          "value": "Book a call with Faizan",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://docsalot.dev/pricing",
+          "quote": "Book a call with Faizan",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "person",
+          "name": "Faizan",
+          "phone": null
+        },
+        {
+          "value": "General email address",
+          "mark": {
+            "kind": "notStated"
+          },
+          "url": "https://docsalot.dev/privacy-policy",
+          "quote": "support@slashml.com",
+          "checkedAt": "2027-01-01",
+          "status": {
+            "kind": "current"
+          },
+          "reach": "generalLine",
+          "name": null,
+          "phone": null
+        }
+      ]
+    }
   }
 ]
